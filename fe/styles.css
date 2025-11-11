@@ -1,0 +1,6 @@
+:root { --panel: rgba(255,255,255,.04); }
+.card.bg-panel { background: var(--panel); border: 1px solid rgba(255,255,255,.06); }
+.small-muted { color: rgba(255,255,255,.6); font-size: .9rem; }
+.badge-soft { background: rgba(255,255,255,.08); border: 1px solid rgba(255,255,255,.12); }
+.grid { display:grid; grid-template-columns: repeat(auto-fill,minmax(260px,1fr)); gap: 12px; }
+.pointer { cursor:pointer; }
