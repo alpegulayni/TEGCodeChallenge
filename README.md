@@ -122,7 +122,6 @@ Frontend runs at:
 | `GET` | `/api/events?venueId={id}` | Returns events at a specific venue |
 | `GET` | `/api/events/{id}` | Returns details for a specific event |
 | `POST` | `/api/events/sync` | Fetches latest data from external API |
-| `GET` | `/health` | Health check endpoint |
 
 ---
 
