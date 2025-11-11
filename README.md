@@ -2,6 +2,10 @@
 
 Browse events by venue with a resilient, cached backend and a lightweight React + TypeScript frontend (no bundler).
 
+
+![Application Screenshot](./output.png)
+
+
 ## Contents
 - Architecture
 - Backend (API)
